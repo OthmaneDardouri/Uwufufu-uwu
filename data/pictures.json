@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-26T10:04:19.456Z",
+ "updated": "2026-11-02T04:21:26.672Z",
  "found": 698,
  "missing": 2,
  "hosts": {
@@ -11,7 +11,7 @@
   "static.wikia.nocookie.net": {
    "browser+referer": "404 image/jpeg",
    "browser,no-referer": "403 text/html; charset=utf-8",
-   "proxy": "503 text/plain / ok"
+   "proxy": "ok"
   },
   "upload.wikimedia.org": {
    "browser+referer": "ok",
