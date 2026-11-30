@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-02T04:21:26.672Z",
+ "updated": "2026-11-30T15:20:02.398Z",
  "found": 698,
  "missing": 2,
  "hosts": {
   "thumb.wikimedia.org": {
-   "browser+referer": "ok",
-   "browser,no-referer": "ok",
+   "browser+referer": "ok / 429 text/html; charset=utf-8",
+   "browser,no-referer": "ok / 429 text/html; charset=utf-8",
    "proxy": "ok"
   },
   "static.wikia.nocookie.net": {
