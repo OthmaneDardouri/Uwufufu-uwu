@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:45:57.956Z",
+ "updated": "2026-12-21T11:44:34.342Z",
  "found": 698,
  "missing": 2,
  "hosts": {
@@ -15,7 +15,7 @@
   },
   "upload.wikimedia.org": {
    "browser+referer": "ok",
-   "browser,no-referer": "ok",
+   "browser,no-referer": "ok / 429 text/html; charset=utf-8",
    "proxy": "ok"
   }
  },
